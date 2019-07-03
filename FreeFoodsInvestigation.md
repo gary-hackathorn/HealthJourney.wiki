@@ -8,19 +8,19 @@ Select a list of "free foods" to investigate and calculate the points value of t
 
 # List of foods I used
 With points
-Food	Points
-Acorn Squash	1
-Apple	5
-Banana	5
-Beans, Black	3
-Beans Pinto	3
-Blue Berries	4
-Cantaloupe	3
-Chick Peas	5
-Corn 1/2	2
-Corn on the Cob	3
-Egg	2
-Pear	5
-Peas	
-Spaghetti Squash	1
-Yogurt Nonfat 1/2	2
+|Food	|Points
+|Acorn Squash	|1
+|Apple	|5
+|Banana	|5
+|Beans, Black	|3
+|Beans Pinto	|3
+|Blue Berries	|4
+|Cantaloupe	|3
+|Chick Peas	|5
+|Corn 1/2	|2
+|Corn on the Cob	|3
+|Egg	|2
+|Pear	|5
+|Peas	|3
+|Spaghetti Squash	|1
+|Yogurt Nonfat 1/2	|2
