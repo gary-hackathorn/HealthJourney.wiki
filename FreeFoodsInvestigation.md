@@ -7,10 +7,20 @@ Step 1:
 Select a list of "free foods" to investigate and calculate the points value of these foods. Then go back and look at the points value that these free foods would have cost.
 
 # List of foods I used
-## Fruit 
-apple, cantaloupe, banana, orange, peach, tangerines,  
-
-## Beans other starchy foods
-black beans, kernel corn, peas, corn, chick peas, 
-
-This list was decided primarily on which foods I was likely to overeat.
+With points
+Food	Points
+Acorn Squash	1
+Apple	5
+Banana	5
+Beans, Black	3
+Beans Pinto	3
+Blue Berries	4
+Cantaloupe	3
+Chick Peas	5
+Corn 1/2	2
+Corn on the Cob	3
+Egg	2
+Pear	5
+Peas	
+Spaghetti Squash	1
+Yogurt Nonfat 1/2	2
