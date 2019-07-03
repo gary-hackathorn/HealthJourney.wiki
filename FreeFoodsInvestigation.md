@@ -27,10 +27,7 @@ With points
 |Spaghetti Squash	|1|
 |Yogurt Nonfat 1/2	|2|
 
+Fast way to point zero point foods.
+1. Make a recipe and add the foods you want to caclulate.
+2. Mark the recipe as a "drink", this forces the free foods to normal points.
 
-
-| Tables   |      Are      |  Cool |
-|----------|:-------------:|------:|
-| col 1 is |  left-aligned | $1600 |
-| col 2 is |    centered   |   $12 |
-| col 3 is | right-aligned |    $1 |
