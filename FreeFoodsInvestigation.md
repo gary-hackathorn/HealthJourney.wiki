@@ -31,3 +31,7 @@ Fast way to point zero point foods.
 1. Make a recipe and add the foods you want to caclulate.
 2. Mark the recipe as a "drink", this forces the free foods to normal points.
 
+Tracking over two weeks 
+Total points from zero point foods was 172 for an average of 12.3 points per day
+That is 136 point per week
+Over that time I consumed 236 point 
