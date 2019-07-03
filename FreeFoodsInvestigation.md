@@ -25,3 +25,11 @@ With points
 |Peas	|3|
 |Spaghetti Squash	|1|
 |Yogurt Nonfat 1/2	|2|
+
+
+
+| Tables   |      Are      |  Cool |
+|----------|:-------------:|------:|
+| col 1 is |  left-aligned | $1600 |
+| col 2 is |    centered   |   $12 |
+| col 3 is | right-aligned |    $1 |
