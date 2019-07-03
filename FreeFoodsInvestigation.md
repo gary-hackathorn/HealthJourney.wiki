@@ -8,8 +8,9 @@ Select a list of "free foods" to investigate and calculate the points value of t
 
 # List of foods I used
 With points
+
 |Food	|Points|
-|----|----|
+|----|:----|
 |Acorn Squash	|1|
 |Apple	|5|
 |Banana	|5|
