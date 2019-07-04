@@ -35,3 +35,4 @@ Tracking over two weeks
 Total points from zero point foods was 172 for an average of 12.3 points per day
 That is 136 point per week
 Over that time I consumed 236 points. 
+[Link to free foods consumed over two week period](https://github.com/gary-hackathorn/HealthJourney/blob/master/FreeFeedStudy.xlsx)
